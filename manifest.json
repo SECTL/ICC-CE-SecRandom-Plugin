@@ -1,0 +1,16 @@
+{
+  "Id": "com.secrandom.inkcanvas.quickdraw",
+  "Name": "SecRandom 闪抽",
+  "Version": "1.0.0",
+  "Description": "从 ICC-CE 工具栏触发 SecRandom 闪抽，使用当前名单和通知设置。",
+  "Author": "SECTL",
+  "Icon": "icon.png",
+  "SourceUrl": "https://github.com/SECTL/ICC-CE-SecRandom-Plugin",
+  "EntranceAssembly": "SecRandomQuickDrawPlugin.dll",
+  "ApiVersion": "1.15.0",
+  "License": "GPL-3.0-only",
+  "Tags": [
+    "SecRandom",
+    "quick-draw"
+  ]
+}

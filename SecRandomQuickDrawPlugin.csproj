@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Version>1.0.0</Version>
+    <HostRoot Condition="'$(HostRoot)' == ''">$(MSBuildThisFileDirectory)..\community</HostRoot>
+    <DefineConstants Condition="'$(Enhanced)' == 'true'">$(DefineConstants);TOOLBAR_REPLACEMENTS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(HostRoot)\InkCanvas.PluginSdk\InkCanvas.PluginSdk.csproj" Private="false" ExcludeAssets="runtime;native" />
+    <ProjectReference Include="$(HostRoot)\InkCanvas.Controls\InkCanvas.Controls.csproj" Private="false" ExcludeAssets="runtime;native" />
+    <PackageReference Include="SecRandom.Integration.Client" Version="1.2.0" ExcludeAssets="contentFiles" />
+  </ItemGroup>
+</Project>
